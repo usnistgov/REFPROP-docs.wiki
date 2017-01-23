@@ -1,12 +1,19 @@
 # Answers to Frequently Asked Questions
 
-The following information gives answers to some of the most frequently asked questions concerning the REFPROP program (www.nist.gov/srd/nist23.cfm).  To download any of the files listed below, right-click on the file and select Save Target As... and then add the file to your Refprop or other appropriate directory.  Sections with new information added during the last several months are identified with a «.  For questions not answered here, please see [the user's guide](www.nist.gov/srd/upload/REFPROP9.PDF)
+The following information gives answers to some of the most frequently asked questions concerning the REFPROP program (<http://www.nist.gov/srd/nist23.cfm>).  To download any of the files listed below, right-click on the file and select Save Target As... and then add the file to your Refprop or other appropriate directory.  Sections with new information added during the last several months are identified with a «.  For questions not answered here, please see [the user's guide](http://www.nist.gov/srd/upload/REFPROP9.PDF)
 
 Please see the additional pages on the right-hand-side for additional information
 
 # Getting Help
 
 Before contacting us, please look in the Help file – most answers can be found there.  If you need to contact us regarding questions that are not answered below, do not send separate emails to those of us that support this work.  Rather, include each person in the same email so that it is not necessary for each of us to respond to your question.  This will free up resources to develop better products.
+
+Furthermore, when you do report problems with the use of REFPROP, here is information that is crucial for us to know to be able to help you:
+
+* What version of REFPROP do you use?
+* What operating system do you use (windows, OSX, linux, etc.)?
+* What **exactly** did you do to cause the problem you see?
+* What error message do you get? (The comment "it doesn't work" doesn't help us help you).  Screenshots of the failure are very helpful.
 
 # Changelog 
 
