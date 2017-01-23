@@ -79,8 +79,6 @@ Additionally, users should cite the reference for either the equation of state o
 
 Span, R. and Wagner, W., J. Phys. Chem. Ref. Data, 25(6):1509-1596, 1996.
 
-Updates to Version 9.1.  Version 9.1 is now the current release. Several problems in version 9.0 (listed below) were found after its release, and these have all been corrected in 9.1.  There are also a few issues with 9.1.  If these affect you, please let us know and we will send you the update.
-
 ## Help File 
 
 The most recent help file from REFPROP is available below.  You should download it to your machine before launching it, otherwise the help file will appear blank.
