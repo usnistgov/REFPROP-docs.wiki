@@ -14,15 +14,15 @@ In the Refprop 9.1 program, the natural gas equation of state has been expanded 
 
 Equations of state are now available for these fluids.  The fluid files are located below and should be placed in your Refprop\Fluids directory.  The fluid files included in version 9.0 incorrectly used the NBP reference state.
 
-      [R1234yf.fld](http://www.boulder.nist.gov/div838/theory/refprop/R1234YF.FLD) (uploaded June 6, 2012 with updated transport equations)
-      [R1234zeE.fld](http://www.boulder.nist.gov/div838/theory/refprop/R1234ZEE.FLD) (uploaded June 6, 2012 with new CAS number and updated transport equations.  This is for R1234ze(E)).
+* [R1234yf.fld](http://www.boulder.nist.gov/div838/theory/refprop/R1234YF.FLD) (uploaded June 6, 2012 with updated transport equations)
+* [R1234zeE.fld](http://www.boulder.nist.gov/div838/theory/refprop/R1234ZEE.FLD) (uploaded June 6, 2012 with new CAS number and updated transport equations.  This is for R1234ze(E)).
       **NOTE** The file name for R1234ze(E) has been renamed as R1234zeE.FLD to avoid confusion with R1234ze(Z).  You should delete your old R1234ze.FLD file when downloading this version.  The contents of the fluid file have not changed. «
-      [R1234zeZ.fld](http://www.boulder.nist.gov/div838/theory/refprop/R1234ZEZ.FLD) (uploaded January 12, 2015 with transport equations.  This is for R1234ze(Z)).
-      [R1233zdE.fld](http://www.boulder.nist.gov/div838/theory/refprop/R1233ZDE.FLD) (uploaded November 9, 2015)
+* [R1234zeZ.fld](http://www.boulder.nist.gov/div838/theory/refprop/R1234ZEZ.FLD) (uploaded January 12, 2015 with transport equations.  This is for R1234ze(Z)).
+* [R1233zdE.fld](http://www.boulder.nist.gov/div838/theory/refprop/R1233ZDE.FLD) (uploaded November 9, 2015)
 
 New refrigerant predefined mixture files are available, such as that for R-448A.  To add these to Refprop, unzip the file below in your Refprop\Mixtures directory.
 
-      [NEWMIX.ZIP](http://www.boulder.nist.gov/div838/theory/refprop/NEWMIX.ZIP) (uploaded October 24, 2016 with 10 new mixtures.  For mixtures with R1234ze(E), you will need to download the renamed file above for this fluid.) «
+[NEWMIX.ZIP](http://www.boulder.nist.gov/div838/theory/refprop/NEWMIX.ZIP) (uploaded October 24, 2016 with 10 new mixtures.  For mixtures with R1234ze(E), you will need to download the renamed file above for this fluid.) «
 
 On November 10, 2015, we released a new mixture file (hmx.bnc) that now contains mixing parameters for every binary of the fluids R-32, R-125, R-134a, R-1234yf, and R-1234ze(E).  With these, mixtures such as R-448A that contain all five of these no longer use the predictive methods to get the interaction parameters.  If you would like this file, please contact us.
 
