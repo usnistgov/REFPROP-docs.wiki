@@ -1,50 +1,29 @@
 # Answers to Frequently Asked Questions
 
+The following information gives answers to some of the most frequently asked questions concerning the REFPROP program (www.nist.gov/srd/nist23.cfm).  To download any of the files listed below, right-click on the file and select Save Target As... and then add the file to your Refprop or other appropriate directory.  Sections with new information added during the last several months are identified with a «.  For questions not answered here, please see [the user's guide](www.nist.gov/srd/upload/REFPROP9.PDF)
+
+Please see the additional pages on the right-hand-side for additional information
+
+# Getting Help
+
 Before contacting us, please look in the Help file – most answers can be found there.  If you need to contact us regarding questions that are not answered below, do not send separate emails to those of us that support this work.  Rather, include each person in the same email so that it is not necessary for each of us to respond to your question.  This will free up resources to develop better products.
 
-The following information gives answers to some of the most frequently asked questions concerning the REFPROP program (www.nist.gov/srd/nist23.cfm).  To download any of the files listed below, right-click on the file and select Save Target As... and then add the file to your Refprop or other appropriate directory.  Sections with new information added during the last several months are identified with a «.  For questions not answered here, please see the user's guide at www.nist.gov/srd/upload/REFPROP9.PDF
+# Changelog 
 
-«There are a few changes in versions 9.0 and 9.1 that may confuse you when you first run the program.  The number of fluids will appear to be much shorter.  Look under Substance/Specify Fluid Set and you will see the ability to select a set of fluids rather than list all of them.  In the Options/Properties menu, the composition box is now missing from the Thermodynamic tab; you will find it in the Mixtures tab along with other properties that are generally displayed only for mixtures.  When copying data from a table, the headers are no longer copied with the data.  If you like that feature, select it in Options/Preferences, then save the defaults.prf file under Options/Save Current Options.  Concerning the Fortran files and the calling routines to the DLL, all of the inputs/outputs to the routines are the same as those to 8.0 so your own code will not have to be updated.  Just replace your old DLL with that from 9.0 or 9.1 and you will be set to go (of course you will also need the new FLD files and the HMX.BNC file).
+There are a few changes in versions 9.0 and 9.1 that may confuse you when you first run the program.  The number of fluids will appear to be much shorter.  Look under Substance/Specify Fluid Set and you will see the ability to select a set of fluids rather than list all of them.  In the Options/Properties menu, the composition box is now missing from the Thermodynamic tab; you will find it in the Mixtures tab along with other properties that are generally displayed only for mixtures.  When copying data from a table, the headers are no longer copied with the data.  If you like that feature, select it in Options/Preferences, then save the defaults.prf file under Options/Save Current Options.  Concerning the Fortran files and the calling routines to the DLL, all of the inputs/outputs to the routines are the same as those to 8.0 so your own code will not have to be updated.  Just replace your old DLL with that from 9.0 or 9.1 and you will be set to go (of course you will also need the new FLD files and the HMX.BNC file).
 
-* Installation Problems
-* REFPROP is a Program, not a Database Containing Measurements
-* Referencing the REFPROP Program in Publications
-* Updates to Version 9.1
-* Help File
+### Issues with Refprop 9.0
 
-Using the Program
+1.  The calculation of d2p/dT2 at constant density is incorrect.
+2.  The reference state for R1234yf and ze should be changed from NBP to IIR.  Updated files are given further below.
+3.  Calculation of isobars for pure fluids at pressures less than the triple point pressure may incorrectly return properties in the liquid phase rather than the vapor phase.
+4.  The manual REFPROP9.PDF and the UserInformation sheet in Refprop.xls incorrectly listed isobutene instead of isobutane for R430A.  (However, the graphical interface and mixture file are correct.)
 
-*  Reference States (enthalpy and entropy differences)
-*  Multiple and Metastable States
-*  Intro to Pure Fluids and 2-Phase States
-*  Intro to Mixtures and 2-Phase States
- 
-Programming
+### Issues with Refprop 9.1
 
-*  Changing Fluids and Calling SETUP Multiple Times
-*  Calculation of the Critical Point and Saturation States in the Critical Region
-*  Calculation of Phase Diagram for Plotting Purposes
-*  FLSH Routines and Metastable States
+1.  Inputs of enthalpy or entropy may not converge, or will converge to the wrong phase.
 
-Error Messages
-
-*  Convergence Failures and Forcing Phase Calculations
-*  Mixture Error Messages
-
-Fluids
-
-*  GERG-2008 Equation of State for Natural Gas Mixtures
-*  HFO-1234yf, 1234ze(E), 1234ze(Z), 1233zd(E), and Refrigerant Mixtures«
-*  Humid Air
-*  Mixture Models
-*  Solids
-*  Transport Properties for Nitrogen, Oxygen, Argon, and Air
-*  Transport Properties for Pseudo-pure Fluids; Adding Pure Fluids to a Mixture Setup
-*  Required Fluids for Distribution
-
-[Linking with other Applications](https://github.com/usnistgov/REFPROP-wrappers)
-
-## Installation Problems.   
+# Installation Problems.   
 
 In some applications where calculations fail after installing versions 9.0 or 9.1, the old DLL from version 7.0 or 8.0 may be hiding in your Windows\System32 directory.  Open up this directory and search for Refprop.dll.  If you find it, delete it (it should never be stored in the Windows directory).  The new one belongs in the Refprop directory along with the executable.
 
@@ -94,19 +73,6 @@ Additionally, users should cite the reference for either the equation of state o
 Span, R. and Wagner, W., J. Phys. Chem. Ref. Data, 25(6):1509-1596, 1996.
 
 Updates to Version 9.1.  Version 9.1 is now the current release. Several problems in version 9.0 (listed below) were found after its release, and these have all been corrected in 9.1.  There are also a few issues with 9.1.  If these affect you, please let us know and we will send you the update.
-
-## Change log
-
-### Issues with Refprop 9.0
-
-1.  The calculation of d2p/dT2 at constant density is incorrect.
-2.  The reference state for R1234yf and ze should be changed from NBP to IIR.  Updated files are given further below.
-3.  Calculation of isobars for pure fluids at pressures less than the triple point pressure may incorrectly return properties in the liquid phase rather than the vapor phase.
-4.  The manual REFPROP9.PDF and the UserInformation sheet in Refprop.xls incorrectly listed isobutene instead of isobutane for R430A.  (However, the graphical interface and mixture file are correct.)
-
-### Issues with Refprop 9.1
-
-1.  Inputs of enthalpy or entropy may not converge, or will converge to the wrong phase.
 
 ## Help File 
 
