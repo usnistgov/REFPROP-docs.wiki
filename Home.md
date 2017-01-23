@@ -60,10 +60,8 @@ or
 
 download the corresponding file from the link below and save it in your ``Windows\System32`` directory on 32 bit machines or to your ``Windows\SysWOW64`` directory on 64 bit machines.
 
-[MSHFLXGD.OCX](http://www.boulder.nist.gov/div838/theory/refprop/mshflxgd.ocx)
-
-[COMDLG32.OCX](http://www.boulder.nist.gov/div838/theory/refprop/COMDLG32.OCX)
-
+* [MSHFLXGD.OCX](http://www.boulder.nist.gov/div838/theory/refprop/mshflxgd.ocx)
+* [COMDLG32.OCX](http://www.boulder.nist.gov/div838/theory/refprop/COMDLG32.OCX)
 
 If the error message continues, you will need to register the file by running the appropriate command below for your system and the missing file:
 
