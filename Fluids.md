@@ -22,7 +22,7 @@ Equations of state are now available for these fluids.  The fluid files are loca
 
 New refrigerant predefined mixture files are available, such as that for R-448A.  To add these to Refprop, unzip the file below in your Refprop\Mixtures directory.
 
-[NEWMIX.ZIP](http://www.boulder.nist.gov/div838/theory/refprop/NEWMIX.ZIP) (uploaded October 24, 2016 with 10 new mixtures.  For mixtures with R1234ze(E), you will need to download the renamed file above for this fluid.) «
+* [NEWMIX.ZIP](http://www.boulder.nist.gov/div838/theory/refprop/NEWMIX.ZIP) (uploaded October 24, 2016 with 10 new mixtures.  For mixtures with R1234ze(E), you will need to download the renamed file above for this fluid.) «
 
 On November 10, 2015, we released a new mixture file (hmx.bnc) that now contains mixing parameters for every binary of the fluids R-32, R-125, R-134a, R-1234yf, and R-1234ze(E).  With these, mixtures such as R-448A that contain all five of these no longer use the predictive methods to get the interaction parameters.  If you would like this file, please contact us.
 
