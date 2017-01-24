@@ -2,7 +2,10 @@
 
 The following information gives answers to some of the most frequently asked questions concerning the REFPROP program (<https://www.nist.gov/srd/refprop>).  To download any of the files listed below, right-click on the file and select Save Target As... and then add the file to your REFPROP or other appropriate directory.  Sections with new information added during the last several months are identified with a «.  For questions not answered here, please see [the user's guide](http://www.nist.gov/srd/upload/REFPROP9.PDF)
 
-Please see the additional pages on the right-hand-side for additional information.
+Please see the additional pages on the right-hand-side for additional information:
+
+* [Error Messages](Error Messages)
+* [Programming](Programming)
 
 # Getting Help
 
