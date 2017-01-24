@@ -80,7 +80,6 @@ Or in BibTeX form:
 ```
 @Misc{LEMMON-RP91,
   Title                    = {{NIST Standard Reference Database 23: Reference Fluid Thermodynamic and Transport Properties-REFPROP, Version 9.1, National Institute of Standards and Technology}},
-
   Author                   = {E. W. Lemmon and M. L. Huber and M. O. McLinden},
   Year                     = {2013},
   Doi                      = {http://dx.doi.org/10.18434/T4JS3C},
