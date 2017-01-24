@@ -4,10 +4,10 @@ The following information gives answers to some of the most frequently asked que
 
 Please see the additional pages on the right-hand-side for additional information:
 
-* [Fluids](Fluids)
+* [Using The Graphical User Interface](Using The Graphical User Interface)
 * [Error Messages](Error Messages)
 * [Programming](Programming)
-* [Using The Graphical User Interface](Using The Graphical User Interface)
+* [Fluids](Fluids)
 
 # Getting Help
 
